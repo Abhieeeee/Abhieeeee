@@ -1,12 +1,12 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:161b22,60:1f6feb,100:58a6ff&height=200&section=header&text=Abhi%20Mishra&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20Nepal%20%F0%9F%87%B3%F0%9F%87%B5&descSize=18&descAlignY=55&descColor=8b949e&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:161b22,60:1f6feb,100:58a6ff&height=200&section=header&text=Abhi%20Mishra&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20DSA%20%26%20Problem%20Solving%20Enthusiast%20%E2%80%A2%20Nepal%20%F0%9F%87%B3%F0%9F%87%B5&descSize=16&descAlignY=55&descColor=8b949e&animation=fadeIn" width="100%" />
 
 </div>
 
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&repeat=true&width=520&height=45&lines=Building+scalable+web+apps+with+Next.js+%26+Supabase;Crafting+clean+UIs+with+React+%26+TypeScript;Always+shipping%2C+always+learning+%F0%9F%9A%80)](https://github.com/Abhieeeee)
+  [![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&repeat=true&width=550&height=45&lines=Cracking+LeetCode+%26+Data+Structures;Building+scalable+web+apps+with+Next.js+%26+Supabase;Crafting+clean+UIs+with+React+%26+TypeScript;Always+shipping%2C+always+learning+%F0%9F%9A%80)](https://github.com/Abhieeeee)
 
 </div>
 
@@ -17,17 +17,57 @@
 ```ts
 const abhi: Developer = {
   location: "Nepal 🇳🇵",
-  focus: "Full-Stack Web Development",
+  focus: "Full-Stack Web Development & Problem Solving (DSA)",
   stack: ["TypeScript", "React", "Next.js", "Supabase", "PostgreSQL"],
-  currently: "Building production-grade web applications",
-  learning: ["System Design", "Advanced SQL", "Performance Optimization"],
+  currently: "Solving DSA problems on LeetCode & building full-stack web applications",
+  learning: ["Advanced Algorithms", "System Design", "Database Optimization"],
   contact: "abhih1009@gmail.com",
 };
 ```
 
 <br/>
 
-## Tech Stack
+## 🧩 Problem Solving & LeetCode Analytics
+
+<div align="center">
+
+  <!-- LeetCode Interactive Stats Card -->
+  <a href="https://leetcode.com/Abhieeeee" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/Abhieeeee?theme=dark&font=Fira%20Code&ext=heatmap" alt="Abhi's LeetCode Stats" width="80%" />
+  </a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+  <a href="https://leetcode.com/Abhieeeee" target="_blank">
+    <img src="https://leetcode-stats-six.vercel.app/api?username=Abhieeeee&theme=dark" alt="LeetCode Progress Breakdown" height="180" />
+  </a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💡 Core DSA Topics Covered
+
+![Arrays](https://img.shields.io/badge/Arrays%20%26%20Hashing-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Two Pointers](https://img.shields.io/badge/Two%20Pointers-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Sliding Window](https://img.shields.io/badge/Sliding%20Window-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Binary Search](https://img.shields.io/badge/Binary%20Search-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Linked Lists](https://img.shields.io/badge/Linked%20Lists-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Trees & Graphs](https://img.shields.io/badge/Trees%20%26%20Graphs-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Dynamic Programming](https://img.shields.io/badge/Dynamic%20Programming-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Greedy & Backtracking](https://img.shields.io/badge/Greedy%20%26%20Backtracking-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+</div>
+
+<br/>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -39,7 +79,7 @@ const abhi: Developer = {
 
 <br/>
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
   <a href="https://github.com/Abhieeeee/trial-Project-">
@@ -53,7 +93,7 @@ const abhi: Developer = {
 
 <br/>
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
   <picture>
@@ -84,7 +124,25 @@ const abhi: Developer = {
 
 <br/>
 
-## Let's Connect
+## 🌐 Competitive Programming & Coding Profiles
+
+<div align="center">
+  <a href="https://leetcode.com/Abhieeeee" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  &nbsp;
+  <a href="https://www.geeksforgeeks.org/user/Abhieeeee" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GFG" />
+  </a>
+  &nbsp;
+  <a href="https://www.hackerrank.com/Abhieeeee" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+  </a>
+</div>
+
+<br/>
+
+## 🤝 Let's Connect
 
 <div align="center">
   <a href="mailto:abhih1009@gmail.com">
